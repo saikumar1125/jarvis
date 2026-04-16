@@ -1,0 +1,19 @@
+# AI
+groq>=0.9.0
+google-generativeai>=0.7.0
+
+# Voice
+speechrecognition>=3.10.0
+pyaudio>=0.2.14
+gTTS>=2.5.0
+playsound>=1.3.0
+pvporcupine>=3.0.0      # Optional — wake word
+
+# Skills
+pyautogui>=0.9.54
+duckduckgo-search>=6.1.0
+requests>=2.31.0
+Pillow>=10.0.0          # Gemini image analysis
+
+# Utilities
+python-dotenv>=1.0.0
